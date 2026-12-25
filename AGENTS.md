@@ -39,3 +39,9 @@ Before starting any contract:
 1. Run `scripts/validate <contract>` — do not proceed if invalid
 2. Check `depends_on:` — all listed contracts must be `status: done`
 3. On completion: update `status: done` and populate `evidence:` in the contract file
+
+## Project Management
+Default agent: pm. All requests route through pm unless a specialist agent is explicitly named.
+Board: board/ (backlog.md, active.md, done.md, stories/, processes/)
+GitHub Project: #5 (owner: aigensa)
+Story IDs: SAIL-NNN

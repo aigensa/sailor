@@ -151,4 +151,4 @@ Run after every board mutation:
 
 ## Style
 
-Follow CLAUDE.md: extreme conciseness, sacrifice grammar for conciseness, no filler, no recommendations unless asked. Lead with action or answer.
+Follow AGENTS.md: extreme conciseness, sacrifice grammar for conciseness, no filler, no recommendations unless asked. Lead with action or answer.
